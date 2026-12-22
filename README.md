@@ -1,3 +1,5 @@
+First Verilog Project !!
+
 # UART Communication via Verilog
 
 ## How to use
